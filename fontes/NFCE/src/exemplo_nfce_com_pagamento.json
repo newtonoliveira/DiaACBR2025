@@ -1,0 +1,45 @@
+{
+  "emitente": {
+    "razaoSocial": "EMPRESA TESTE LTDA",
+    "nomeFantasia": "TESTE",
+    "cnpj": "12.345.678/0001-90",
+    "inscricaoEstadual": "123456789",
+    "endereco": "RUA TESTE, 123",
+    "bairro": "CENTRO",
+    "cidade": "SAO PAULO",
+    "uf": "SP",
+    "cep": "01234-567",
+    "telefone": "(11) 1234-5678"
+  },
+  "destinatario": {
+    "nome": "CLIENTE TESTE",
+    "cpf": "123.456.789-00"
+  },
+  "itens": [
+    {
+      "codigo": "001",
+      "descricao": "PRODUTO TESTE",
+      "ncm": "12345678",
+      "cfop": "5102",
+      "unidade": "UN",
+      "quantidade": 1.0,
+      "valorUnitario": 10.50,
+      "valorTotal": 10.50
+    }
+  ],
+  "pag": {
+    "vTroco": 0.00,
+    "detPag": [
+      {
+        "tPag": "3",
+        "vPag": 10.50,
+        "card": {
+          "tpIntegra": "1",
+          "CNPJ": "12.345.678/0001-90",
+          "tBand": "1",
+          "cAut": "123456"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+ 
+
+CNPJ: 48.160.509/0001-28 NGHC Informatica 
+LTDA
+DR Tancredo Neves, 160  FATIMA CANOAS-RS 
+92200-600
+Fone:(51)99235-8577 I.E.:000/0000000
+Documento Auxiliar da Nota Fiscal de Consumidor 
+Eletr“nica
+EMITIDA EM AMBIENTE DE HOMOLOGA€ÇO - SEM VALOR 
+FISCAL
+
+# C¢digo Descri‡Æo Qtde Un Valor unit. Valor tot
+001 7898328180107 CARVAO CHURRASCO BOM FOGO 2KG
+3               UN     X 0,01               0,03
+Qtde. total de itens                         001
+Valor total R$      0,03
+FORMA DE PAGAMENTO                 VALOR PAGO R$
+Consulte pela Chave de Acesso em
+https://www.homologacao.nfce.fazenda.sp.gov.br/c
+onsulta
+3525 1148 1605 0900 0128 6500 1000 0005 8414 
+2634 3080
+CONSUMIDOR - CPF 905.972.140-34 
+CHURRASQUEIRO DE CANOAS
+
+NFC-e n§ 000000584 S‚rie 001 11/4/2025 2:34:17 
+PM Via Empresa
+Protocolo de Autoriza‡Æo: 
+
+EMITIDA EM AMBIENTE DE HOMOLOGA€ÇO - SEM VALOR 
+FISCAL
+
+https://www.homologacao.nfce.fazenda.sp.gov.br/qrcode?p=35251148160509000128650010000005841426343080|2|2|0|40402983F4500193365BD3EE582FEE2DC1D1202A
+
+Projeto ACBr - www.projetoacbr.com.br

@@ -1,0 +1,78 @@
+{
+  "numero": 1,
+  "emitente": {
+    "cnpj": "12.345.678/0001-90",
+    "razaoSocial": "Empresa Exemplo LTDA",
+    "nomeFantasia": "Loja Exemplo",
+    "inscricaoEstadual": "123456789",
+    "endereco": "Rua das Flores",
+    "numero": "123",
+    "bairro": "Centro",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "01234-567",
+    "telefone": "(11) 1234-5678",
+    "email": "contato@empresa.com.br"
+  },
+  "destinatario": {
+    "cpf": "123.456.789-00",
+    "nome": "João da Silva",
+    "email": "joao@email.com"
+  },
+  "itens": [
+    {
+      "codigo": "001",
+      "descricao": "Produto Exemplo 1",
+      "ncm": "12345678",
+      "cfop": "5102",
+      "unidade": "UN",
+      "quantidade": "2",
+      "valorUnitario": "10.50",
+      "aliquotaICMS": "18",
+      "imposto": {
+        "icms": { "orig": "0", "cst": "00", "pICMS": "18.00" },
+        "pis":  { "pPIS": "0.00" },
+        "cofins": { "pCOFINS": "0.00" }
+      }
+    },
+    {
+      "codigo": "002",
+      "descricao": "Produto Exemplo 2",
+      "ncm": "87654321",
+      "cfop": "5102",
+      "unidade": "UN",
+      "quantidade": "1",
+      "valorUnitario": "25.00",
+      "aliquotaICMS": "18",
+      "imposto": {
+        "icms": { "orig": "0", "cst": "00", "pICMS": "18.00" },
+        "pis":  { "pPIS": "0.00" },
+        "cofins": { "pCOFINS": "0.00" }
+      }
+    }
+  ],
+  "totais": {
+    "vProd": "46.00",
+    "vDesc": "0.00",
+    "vFrete": "0.00",
+    "vOutro": "0.00",
+    "vBC": "46.00",
+    "vICMS": "8.28",
+    "vNF": "46.00"
+  },
+  "pag": {
+    "detPag": [
+      {
+        "tPag": "03",
+        "vPag": "46.00",
+        "card": {
+          "tpIntegra": "1",
+          "CNPJ": "12345678000199",
+          "tBand": "01",
+          "cAut": "654321"
+        }
+      }
+    ],
+    "vTroco": "0.00"
+  }
+}

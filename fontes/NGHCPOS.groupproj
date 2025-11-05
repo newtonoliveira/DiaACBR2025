@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{2EC84E61-C6F8-443A-AA5A-E2F946FD104F}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="nghc.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="NFCE\EmissorNFCe.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="nghc">
+        <MSBuild Projects="nghc.dproj"/>
+    </Target>
+    <Target Name="nghc:Clean">
+        <MSBuild Projects="nghc.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="nghc:Make">
+        <MSBuild Projects="nghc.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="EmissorNFCe">
+        <MSBuild Projects="NFCE\EmissorNFCe.dproj"/>
+    </Target>
+    <Target Name="EmissorNFCe:Clean">
+        <MSBuild Projects="NFCE\EmissorNFCe.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="EmissorNFCe:Make">
+        <MSBuild Projects="NFCE\EmissorNFCe.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="nghc;EmissorNFCe"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="nghc:Clean;EmissorNFCe:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="nghc:Make;EmissorNFCe:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
